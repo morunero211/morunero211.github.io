@@ -451,6 +451,22 @@ a:hover { color: var(--accent); }
   letter-spacing: -0.03em;
 }
 
+/* 오른쪽 여백의 영문 페이지명 (장식용, 768px 이하에서는 숨김) */
+.page-hero-en {
+  position: absolute;
+  z-index: 1;
+  right: max(20px, calc((100% - var(--container)) / 2 + 20px));
+  bottom: 56px;
+  font-size: clamp(3rem, 6.5vw, 6rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #DDE1E6;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
 /* ===== 주요 협력업체 및 거래처 (common.js가 주입) ===== */
 .partners-section {
   padding: 96px 0;
@@ -480,19 +496,11 @@ a:hover { color: var(--accent); }
   max-height: 52px;
   max-width: 100%;
   object-fit: contain;
-  filter: grayscale(1);
-  opacity: 0.75;
-  transition: filter 0.2s ease, opacity 0.2s ease;
 }
 
 .partner-logo:hover {
   border-color: rgba(42, 157, 93, 0.35);
   box-shadow: var(--shadow-sm);
-}
-
-.partner-logo:hover img {
-  filter: none;
-  opacity: 1;
 }
 
 /* ===== Footer ===== */
@@ -688,6 +696,8 @@ table {
 
   .container,
   .navbar-container { padding: 0 16px; }
+
+  .page-hero-en { display: none; }
 
   .page-hero {
     padding: calc(var(--navbar-height) + 44px) 16px 40px;

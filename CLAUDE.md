@@ -139,11 +139,12 @@ images/                 → 로고, 조직도, 대표 서명, certification/, co
 - 서브페이지 상단 배너는 공통 `.page-hero` 패턴:
   ```html
   <div class="page-hero">
+    <div class="page-hero-en" aria-hidden="true">Records</div>
     <div class="page-hero-bg-text">Records</div>
     <div class="page-hero-content"><h1>실적현황</h1></div>
   </div>
   ```
-- `.page-hero-bg-text`는 영문 eyebrow 라벨로, `h1`은 큰 제목으로 표시된다. GNB가 fixed라서 히어로가 상단 여백(`--navbar-height`)을 갖고 있으니, 히어로 없이 시작하는 페이지를 만들 때는 상단 여백을 직접 준다.
+- `.page-hero-bg-text`는 영문 eyebrow 라벨로, `h1`은 큰 제목으로 표시된다. `.page-hero-en`은 오른쪽 여백에 크게 들어가는 연회색 영문 페이지명(장식용, 768px 이하 숨김)이다. GNB가 fixed라서 히어로가 상단 여백(`--navbar-height`)을 갖고 있으니, 히어로 없이 시작하는 페이지를 만들 때는 상단 여백을 직접 준다.
 - 레이아웃 래퍼 `.container`(max 1180px, `--container`).
 - 반응형 브레이크포인트: 1200 / 1024 / 768 / 480px.
 - 페이지 내부 링크·GNB·푸터 모두 상대경로(`records.html`).
