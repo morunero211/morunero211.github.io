@@ -102,6 +102,7 @@ function renderRecords(selectedId) {
       <div class="company-header">
         ${logoHTML}
         <h4>${company.name}</h4>
+        <span class="company-count">${company.records.length}건</span>
       </div>
       <div class="company-table">
         <table>
